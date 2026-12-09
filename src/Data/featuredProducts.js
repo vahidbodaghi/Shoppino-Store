@@ -1,0 +1,53 @@
+
+const featuredProducts = [
+  {
+    id: 101,
+    name: "Apple MacBook Pro M4",
+    category: "Laptops",
+    price: 1999,
+    oldPrice: 2199,
+    rating: 4.9,
+    reviews: 245,
+    image: "/public/01_hero_studio_shot.webp",
+    badge: "Editor's Choice",
+    isFeatured: true,
+  },
+  {
+    id: 102,
+    name: "Sony WH-1000XM6",
+    category: "Headphones",
+    price: 399,
+    oldPrice: 449,
+    rating: 4.8,
+    reviews: 186,
+    image: "/public/03_close_up_of_display.webp",
+    badge: "Top Rated",
+    isFeatured: true,
+  },
+  {
+    id: 103,
+    name: "Apple iPhone 17 Pro Max",
+    category: "Smartphones",
+    price: 1199,
+    oldPrice: 1299,
+    rating: 4.9,
+    reviews: 312,
+    image: "/public/05_side_profile_view.webp",
+    badge: "Featured",
+    isFeatured: true,
+  },
+  {
+    id: 104,
+    name: "Samsung Galaxy Watch Ultra",
+    category: "Smart Watches",
+    price: 649,
+    oldPrice: 0,
+    rating: 4.7,
+    reviews: 128,
+    image: "/public/08_daily_use_context_scene.webp",
+    badge: "Popular",
+    isFeatured: true,
+  },
+];
+
+export default featuredProducts;
