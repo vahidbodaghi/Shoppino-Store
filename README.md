@@ -1,16 +1,98 @@
-# React + Vite
+# Shoppino Store 🛍️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive e-commerce frontend built with React 19, Vite 8, and Tailwind CSS 4.
 
-Currently, two official plugins are available:
+Shoppino Store is a frontend shopping project focused on creating a clean, modern, and user-friendly online shopping experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+[Visit Shoppino Store](https://vahidbodaghi.github.io/Shoppino-Store/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Modern and responsive UI
+- Component-based architecture
+- Client-side navigation
+- Interactive shopping interface
+- Responsive layouts
+- Product sliders and carousels
+- Modern styling with Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 19 | UI Development |
+| Vite 8 | Development & Build Tool |
+| Tailwind CSS 4 | Styling |
+| React Router 8 | Client-side Routing |
+| React Icons 5 | Icons |
+| Swiper 14 | Sliders & Carousels |
+| ESLint 10 | Code Quality |
+| GitHub Pages | Deployment |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/vahidbodaghi/Shoppino-Store.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd Shoppino-Store
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📦 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+| `npm run deploy` | Build and deploy to GitHub Pages |
+
+## 🌍 Deployment
+
+This project is deployed using GitHub Pages and the `gh-pages` package.
+
+To deploy the latest version:
+
+```bash
+npm run deploy
+```
+
+The `predeploy` script automatically runs the production build before deployment.
+
+## 👨‍💻 Author
+
+**Vahid Bodaghi**
+
+- GitHub: [@vahidbodaghi](https://github.com/vahidbodaghi)
+- Live Demo: [Shoppino Store](https://vahidbodaghi.github.io/Shoppino-Store/)
+
+---
+
+⭐ If you like this project, consider giving it a star!
